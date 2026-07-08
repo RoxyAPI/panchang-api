@@ -9,23 +9,23 @@
 [![Methodology](https://img.shields.io/badge/Methodology-NASA_JPL_verified-f59e0b?style=for-the-badge&logo=nasa&logoColor=white)](https://roxyapi.com/methodology)
 
 [![MCP Server](https://img.shields.io/badge/MCP_Server-Streamable_HTTP-8b5cf6?style=for-the-badge&logo=anthropic&logoColor=white)](https://roxyapi.com/docs/mcp)
-[![SDK](https://img.shields.io/badge/SDK-TypeScript_+_Python-3b82f6?style=for-the-badge&logo=npm&logoColor=white)](https://roxyapi.com/docs/sdk)
+[![SDK](https://img.shields.io/badge/SDK-TypeScript_+_Python_+_PHP_+_C%23_+_Go_+_WordPress-3b82f6?style=for-the-badge&logo=npm&logoColor=white)](https://roxyapi.com/docs/sdk)
 
 ## What is Panchang API
 
-The Panchang API returns a complete Hindu calendar (panchang) for any date and observer location. One call delivers all five limbs: Tithi (lunar day), Nakshatra (lunar mansion), Yoga, Karana, and Vara. It then adds sunrise, sunset, moonrise, moonset, Rahu Kaal, Yamaganda, Gulika Kaal, Abhijit Muhurta, Brahma Muhurta, Chandrabalam, Tarabalam, Varjyam, and Amrit Kalam. Powered by Roxy Ephemeris, verified against NASA JPL Horizons, and available through 12 spiritual domains in one subscription. The Remote MCP server at `https://roxyapi.com/mcp/vedic-astrology` makes the panchang API instantly usable in Claude, Cursor, or any MCP-compatible agent.
+The Panchang API returns a complete Hindu calendar (panchang) for any date and observer location. One call delivers all five limbs: Tithi (lunar day), Nakshatra (lunar mansion), Yoga, Karana, and Vara. It then adds sunrise, sunset, moonrise, moonset, Rahu Kaal, Yamaganda, Gulika Kaal, Abhijit Muhurta, Brahma Muhurta, Chandrabalam, Tarabalam, Varjyam, and Amrit Kalam. Powered by Roxy Ephemeris, verified against NASA JPL Horizons, and available through 12+ spiritual domains in one subscription. The Remote MCP server at `https://roxyapi.com/mcp/vedic-astrology` makes the panchang API instantly usable in Claude, Cursor, or any MCP-compatible agent.
 
 ## Why this API
 
 | Property | Value |
 |----------|-------|
-| Coverage | 12 spiritual domains in one subscription |
+| Coverage | 12+ spiritual domains in one subscription |
 | Calculation | Roxy Ephemeris, verified against NASA JPL Horizons |
 | MCP server | `https://roxyapi.com/mcp/vedic-astrology` (Streamable HTTP, no local setup) |
-| SDKs | TypeScript on npm `@roxyapi/sdk`, Python on PyPI `roxy-sdk` |
+| SDKs | TypeScript on npm `@roxyapi/sdk`, Python on PyPI `roxy-sdk`, PHP on Packagist `roxyapi/sdk`, C# on NuGet `RoxyApi.Sdk`, Go `github.com/RoxyAPI/sdk-go`, WordPress plugin `roxyapi` |
 | Pricing | One key, flat per call, $39 for 25K calls |
 | Licensing | Personal and commercial use, including closed source apps. No AGPL or GPL entanglement. [Full terms](https://roxyapi.com/policy/license) |
-| Last verified | 2026-Q2 |
+| Last verified | 2026-Q3 |
 
 ## Quick start
 
@@ -236,6 +236,10 @@ This repo ships an [AGENTS.md](AGENTS.md) execution playbook. Cursor, Claude Cod
 - [Full API reference](https://roxyapi.com/api-reference) interactive Scalar UI
 - [TypeScript SDK on npm](https://www.npmjs.com/package/@roxyapi/sdk)
 - [Python SDK on PyPI](https://pypi.org/project/roxy-sdk/)
+- [PHP SDK on Packagist](https://packagist.org/packages/roxyapi/sdk)
+- [C# SDK on NuGet](https://www.nuget.org/packages/RoxyApi.Sdk)
+- [Go SDK on pkg.go.dev](https://pkg.go.dev/github.com/RoxyAPI/sdk-go)
+- [WordPress plugin](https://wordpress.org/plugins/roxyapi/)
 - [llms.txt](https://roxyapi.com/llms.txt) full LLM citation index
 - [Top level AGENTS.md](https://roxyapi.com/AGENTS.md)
 
