@@ -6,7 +6,7 @@
   "description": "Panchang API. Tithi, nakshatra, yoga, karana plus 15 muhurtas including rahu kaal, abhijit",
   "license": "MIT",
   "dependencies": {
-    "@roxyapi/sdk": "^1.2.45"
+    "@roxyapi/sdk": "^1.2.80"
   },
   "scripts": {
     "ts": "bun example.ts",
